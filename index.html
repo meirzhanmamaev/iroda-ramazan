@@ -59,8 +59,12 @@ body{margin:0;background:#efe9df;color:var(--ink);font:500 15.5px/1.7 "Cormorant
 
 <main class="page">
 <style>
-.hero{position:relative;padding:150px 24px 44px;min-height:92svh;display:flex;flex-direction:column;justify-content:center}
-.hero .gt{position:absolute;top:-34px;left:50%;width:125%;transform:translateX(-50%) scaleY(-1)}
+.hero{position:relative;padding:0 0 40px;overflow:hidden}
+.ph{position:relative;margin:0}
+.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;-webkit-mask-image:linear-gradient(transparent 0,#000 16%,#000 80%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 16%,#000 80%,transparent 100%)}
+.hero .ph img{aspect-ratio:auto;max-height:78svh;object-position:50% 25%;-webkit-mask-image:linear-gradient(#000 55%,transparent 98%);mask-image:linear-gradient(#000 55%,transparent 98%);animation:zoom 14s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:none}}
+.hero .txt{position:relative;margin-top:-120px;padding:0 24px}
 .hero .kick{font-size:14px;color:var(--br);opacity:.85}
 .hero .nm{font-size:clamp(66px,19vw,90px);margin:6px 0 0}
 .hero .amp{display:block;font-size:.45em;margin:-6px 0}
@@ -71,11 +75,13 @@ body{margin:0;background:#efe9df;color:var(--ink);font:500 15.5px/1.7 "Cormorant
 #mus.on svg{animation:spin 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 <section class="hero" id="hero">
-<svg class="gt" viewBox="0 0 400 130"><use href="#gar"/></svg>
+<figure class="ph"><img src="p1.jpg" alt="Қалыңдықтың сәукелесі" fetchpriority="high"></figure>
+<div class="txt">
 <div class="kick caps">Аяулы қызымыздың қыз ұзату тойы</div>
 <div class="nm sc">Ирода<span class="amp">&amp;</span>Рамазан</div>
 <svg class="dv" viewBox="0 0 200 12"><use href="#dv"/></svg>
 <div class="date caps">18 желтоқсан 2026 · 17:00</div>
+</div>
 </section>
 <button id="mus" type="button" aria-label="Әуенді қосу немесе тоқтату"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M9 17.5A2.5 2.5 0 1 1 7 15V5l11-2v11.5A2.5 2.5 0 1 1 16 12V6.3L9 7.6z"/></svg></button>
 
@@ -104,6 +110,7 @@ body{margin:0;background:#efe9df;color:var(--ink);font:500 15.5px/1.7 "Cormorant
 .letter p{font-size:17px;font-style:italic;line-height:1.75;margin:0 0 14px;color:var(--ink)}
 .letter .sig{font-size:34px;margin-top:8px}
 </style>
+<figure class="ph rv"><img src="p3.jpg" alt="Қол ұстасқан жастар"></figure>
 <section style="padding:10px 22px 30px"><div class="rv"><div class="letter">
 <div class="hd sc">Ата-ана тілегі</div>
 <svg class="dv" viewBox="0 0 200 12"><use href="#dv"/></svg>
@@ -154,6 +161,7 @@ body{margin:0;background:#efe9df;color:var(--ink);font:500 15.5px/1.7 "Cormorant
 .cd small{font-size:12px}.cd em{font-style:normal;font-size:32px;line-height:1.05;color:var(--br)}
 #done{display:none;font-size:40px}
 </style>
+<figure class="ph rv"><img src="p2.jpg" alt="Сәукеле"></figure>
 <section class="sec hosts"><div class="rv">
 <svg class="dv" viewBox="0 0 200 12"><use href="#dv"/></svg>
 <div class="hd sc">Той иелері:</div>
